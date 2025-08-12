@@ -1,0 +1,69 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Poppins:wght@700');
+
+/* Fontawesome */
+@import url('https://use.fontawesome.com/releases/v6.1.2/css/all.css');
+
+/* Components */
+@import url('../css/components/banner.css');
+@import url('../css/components/button.css');
+@import url('../css/components/card.css');
+
+/* Utilities */
+body {
+  margin: 0;
+  font-family: Open Sans;
+}
+
+h1, h2, h3, h4 {
+  font-family: Poppins;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Custom design below! */
+.cards{
+  display:flex;
+  width: 100%;
+  justify-content: center;
+  gap: 90px;
+}
+
+.cards p{
+  color: #808080
+}
+
+.how-it-works h2{
+  text-align: center;
+}
+
+.how-it-works{
+  margin-bottom: 30px;
+}
+
+.footer-links a{
+  color: #1CDD87;
+  font-size: 30px;
+  margin-right: 10px;
+}
+
+.footer{
+  background-color: #2C2B2B;
+  height: 215px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-content{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer-content p{
+  color: #6A6B6B;
+}
